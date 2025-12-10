@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: bold-keller-8af6bf2962-srv
+spec:
+  selector:
+    app: bold-keller-8af6bf2962
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
